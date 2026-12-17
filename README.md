@@ -7,6 +7,7 @@ A gold-per-hour farming tracker for World of Warcraft, in the spirit of KiwiFarm
 ## Features
 - **Live stats:** session time, items looted, gold from quests, looted cash, item value, gold/hour and gold total.
 - **Auction pricing via Oribos Exchange:** each item is valued at its realm (or region) market price. Items without price data fall back to vendor price.
+- **Bind on pickup items** are always valued at vendor price, because they can't be auctioned and any market data for them is stale.
 - **Flyout panel:** click the small tab on the window's edge to flip out two views:
   - **Recent:** your newest loot first, with each stack's value.
   - **History:** your last 10 sessions with date, zone, duration, total and gold/hour. Hover a row for the full breakdown and scroll with the mouse wheel if they don't all fit.
@@ -15,8 +16,9 @@ A gold-per-hour farming tracker for World of Warcraft, in the spirit of KiwiFarm
 
 ## Installation
 1. Install [Oribos Exchange](https://oribos.exchange) if you want auction prices (without it GoldRush uses vendor prices only).
-2. Copy the `GoldRush` folder from this repo into your client's `Interface/AddOns` folder, so you end up with `Interface/AddOns/GoldRush/GoldRush.toc`. Copy the `GoldRush` folder itself, not the whole repo.
-3. Start the game (or `/reload`) and type `/gr start`.
+2. Get GoldRush: on this page choose **Code > Download ZIP** and extract it, or clone the repo.
+3. Put the files in a folder named exactly `GoldRush` inside your client's `Interface/AddOns` folder, so you end up with `Interface/AddOns/GoldRush/GoldRush.toc`. A GitHub ZIP extracts as `GoldRush-main`, so rename it to `GoldRush`.
+4. Start the game (or `/reload`) and type `/gr start`.
 
 ## Quick start
 1. Go farming and press **Start** (or `/gr start`).
