@@ -1,0 +1,31 @@
+# Archives (release builds, update zips)
+*.zip
+*.7z
+*.rar
+*.tar.gz
+
+# OS clutter
+.DS_Store
+Thumbs.db
+ehthumbs.db
+desktop.ini
+$RECYCLE.BIN/
+
+# Editors / IDEs
+.vscode/
+.idea/
+*.swp
+*~
+
+# Backups, logs, temp files
+*.bak
+*.orig
+*.log
+*.tmp
+
+# Secrets / local config
+.env
+
+# Addon tooling output
+.release/
+luac.out
